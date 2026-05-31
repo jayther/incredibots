@@ -1,0 +1,13 @@
+BODY {
+	color: #000000;
+	font-size: 14px;
+	font-family: verdana, arial, sans-serif;
+	background-image: url('/images/bg_colour_outside.gif');
+}
+A {
+	text-decoration : none;
+	color: #0000FF;
+}
+A:HOVER {
+	text-decoration : underline;
+}
