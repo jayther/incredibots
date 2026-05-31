@@ -1,0 +1,127 @@
+I modified every instance of "max(1, min(30, variable))" with "variable", documenting the old and new lines by commenting like so:
+
+-----------------------------------------
+//CE PROBLEM
+//variable1 = max(1, min(30, variable2));
+
+//CE FIX
+variable1 = variable2;
+-----------------------------------------
+
+You can find all of the lines I modified by doing a global search for "//CE " (including the space), "//CE PROBLEM", or "//CE FIX". Read the "README.txt" file in the "IncrediBots Open Source" folder for details on what the changes do and how to work with them.
+
+MODIFIED FILES
+--------------
+src
+ |
+ |  .-- IncrediBots2 CE
+ |  |    |
+ |  |    '-- Parts
+ |  |         |
+ |  |         |  .-- Cannon.as
+ |  |         |  |    |
+ |  |         |  |    |  .-- Lines 132 - 136
+ |  |         |  |    |  |
+ |  |         |  |    '--+-- Lines 211 - 215
+ |  |         |  |       |
+ |  |         |  |       '-- Lines 241 - 245
+ |  |         |  |
+ |  |         |  +-- Circle.as
+ |  |         |  |    |
+ |  |         |  |    '-- Lines 64 - 68
+ |  |         |  |
+ |  |         |  +-- PrismaticJoint.as
+ |  |         |  |    |
+ |  |         |  |    |  .-- Lines 317 - 321
+ |  |         |  |    |  |
+ |  |         |  |    |  +-- Lines 383 - 387
+ |  |         |  |    |  |
+ |  |         |  |    |  +-- Lines 394 - 398
+ |  |         |  |    |  |
+ |  |         |  |    '--+-- Lines 403 - 407
+ |  |         |  |       |
+ |  |         |  |       +-- Lines 413 - 417
+ |  |         |  |       |
+ |  |         |  |       +-- Lines 422 - 426
+ |  |         |  |       |
+ |  |         '--|       '-- Lines 437 - 441
+ |  |            |
+ '--|            +-- Rectangle.as
+    |            |    |
+    |            |    '-- Lines 121 - 125
+    |            |
+    |            +-- RevoluteJoint.as
+    |            |    |
+    |            |    |  .-- Lines 93 - 97
+    |            |    |  |
+    |            |    |  +-- Lines 142 - 146
+    |            |    |  |
+    |            |    |  +-- Lines 153 - 157
+    |            |    |  |
+    |            |    '--+-- Lines 162 - 166
+    |            |       |
+    |            |       +-- Lines 171 - 175
+    |            |       |
+    |            |       +-- Lines 180 - 184
+    |            |       |
+    |            |       '-- Lines 194 - 198
+    |            |
+    |            +-- Thrusters.as
+    |            |    |
+    |            |    '-- Lines 73 - 77
+    |            |
+    |            '-- Triangle.as
+    |                 |
+    |                 '-- Lines 144 - 148
+    |
+    '-- IncrediBots1 CE
+         |
+         '-- Parts
+              |
+              |  .-- Circle.as
+              |  |    |
+              |  |    '-- Lines 62 - 66
+              |  |
+              |  +-- PrismaticJoint.as
+              |  |    |
+              |  |    |  .-- Lines 293 - 297
+              |  |    |  |
+              |  |    |  +-- Lines 359 - 363
+              |  |    |  |
+              |  |    |  +-- Lines 370 - 374
+              |  |    |  |
+              |  |    '--+-- Lines 379 - 383
+              |  |       |
+              |  |       +-- Lines 389 - 393
+              |  |       |
+              |  |       +-- Lines 398 - 402
+              |  |       |
+              |  |       '-- Lines 413 - 417
+              |  |
+              |  +-- Rectangle.as
+              |  |    |
+              '--|    '-- Lines 119 - 123
+                 |
+                 +-- RevoluteJoint.as
+                 |    |
+                 |    |  .-- Lines 84 - 88
+                 |    |  |
+                 |    |  +-- Lines 133 - 136
+                 |    |  |
+                 |    |  +-- Lines 144 - 148
+                 |    |  |
+                 |    '--+-- Lines 153 - 157
+                 |       |
+                 |       +-- Lines 162 - 166
+                 |       |
+                 |       +-- Lines 171 - 175
+                 |       |
+                 |       '-- Lines 185 - 189
+                 |
+                 +-- Thrusters.as
+                 |    |
+                 |    '-- Lines 65 - 68
+                 |
+                 +-- Triangle.as
+                      |
+                      '-- Lines 138 - 141
