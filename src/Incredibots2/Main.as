@@ -67,7 +67,7 @@ import mx.core.BitmapAsset;
 		static public var premiumMode:Boolean = false;
 		static public var enableSound:Boolean = true;
 		
-		static public const VERSION_STRING:String = "2.22";
+		static public const VERSION_STRING:String = "2.23";
 		static public const DEBUG_VERSION:Boolean = true;
 		static public const ENABLE_SITE_LOCK:int = 643 - (DEBUG_VERSION ? 2 : 1);
 		static public var _mochiads_game_id:String = "50feb50977299858";
@@ -117,6 +117,10 @@ import mx.core.BitmapAsset;
 			
 			LSOManager.Init();
 			
+			// Hide the mouse
+			Mouse.hide();
+			stage.addEventListener(Event.MOUSE_LEAVE,rehideMouse);
+			
 			if (DEBUG_VERSION) {
 				//m_fpsCounter.x = 7;
 				//m_fpsCounter.y = 525;
@@ -129,6 +133,10 @@ import mx.core.BitmapAsset;
 		
 		private function Init(e:Event):void {
 			Input.Init();
+		}
+		
+		private function rehideMouse(e:Event):void {			
+			Mouse.hide();
 		}
 		
 		public function update(e:Event):void {
@@ -247,9 +255,6 @@ import mx.core.BitmapAsset;
 			
 			// Update input (last)
 			Input.update();
-			
-			// Hide the mouse
-			Mouse.hide();
 			
 			//trace(getTimer() + "\n");
 			

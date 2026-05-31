@@ -1,4 +1,4 @@
-package General
+﻿package General
 {
 	import Box2D.Collision.b2AABB;
 	import Box2D.Common.Math.b2Vec2;
@@ -947,6 +947,8 @@ package General
 			
 			b.readUTF();
 			b.readUTF();
+			b.readInt();
+			b.readInt();
 			ControllerGame.potentialRobotPublic = true;
 			ControllerGame.potentialRobotEditable = true;
 			b.readInt();
@@ -991,6 +993,8 @@ package General
 			
 			b.readUTF();
 			b.readUTF();
+			b.readInt();
+			b.readInt();
 			ControllerGame.potentialChallengePublic = true;
 			ControllerGame.potentialChallengeEditable = true;
 			return ExtractChallengeFromByteArray(b);
